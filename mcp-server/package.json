@@ -1,0 +1,36 @@
+{
+    "name": "server",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "type": "commonJs",
+    "bin": {
+        "create-mcp-server": "./build/index.js"
+    },
+    "scripts": {
+        "build": "tsc && chmod 755 build/index.js"
+    },
+    "files": [
+        "build"
+    ],
+    "keywords": [],
+    "author": "itsuki",
+    "license": "ISC",
+    "dependencies": {
+        "@ai-sdk/google": "^2.0.8",
+        "@inquirer/prompts": "^7.8.4",
+        "@modelcontextprotocol/sdk": "^1.17.0",
+        "ai": "^5.0.22",
+        "axios": "^1.11.0",
+        "cors": "^2.8.5",
+        "dotenv": "^17.2.1",
+        "express": "^5.1.0",
+        "zod": "^3.25.76"
+    },
+    "devDependencies": {
+        "@types/cors": "^2.8.19",
+        "@types/express": "^5.0.1",
+        "@types/node": "^22.14.0",
+        "typescript": "^5.8.3"
+    }
+}
